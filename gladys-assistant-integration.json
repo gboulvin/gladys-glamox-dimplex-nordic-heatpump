@@ -3,10 +3,10 @@
   "type": "device",
   "name": "Glamox",
   "description": {
-    "en": "Radiateurs connectés nordiques",
-    "fr": "Intégration Glamox / Dimplex Nordic (heatpump) pour Gladys Assistant.",
-    "de": "Glamox / Dimplex Nordic (heatpump)-Integration für Gladys Assistant.",
-    "es": "Integración de Glamox / Dimplex Nordic (heatpump) para Gladys Assistant."
+    "en": "Control Glamox / Dimplex Nordic connected heaters from the cloud.",
+    "fr": "Pilotez vos radiateurs connectés Glamox / Dimplex Nordic via le cloud.",
+    "de": "Steuern Sie vernetzte Glamox / Dimplex Nordic Heizkörper über die Cloud.",
+    "es": "Controla tus radiadores conectados Glamox / Dimplex Nordic desde la nube."
   },
   "version": "1.0.0",
   "docker_image": "ghcr.io/gboulvin/gladys-glamox-dimplex-nordic-heatpump:1.0.0",
