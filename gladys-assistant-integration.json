@@ -8,8 +8,8 @@
     "de": "Steuern Sie vernetzte Glamox / Dimplex Nordic Heizkörper über die Cloud.",
     "es": "Controla tus radiadores conectados Glamox / Dimplex Nordic desde la nube."
   },
-  "version": "1.0.0",
-  "docker_image": "ghcr.io/gboulvin/gladys-glamox-dimplex-nordic-heatpump:1.0.0",
+  "version": "1.1.0",
+  "docker_image": "ghcr.io/gboulvin/gladys-glamox-dimplex-nordic-heatpump:1.1.0",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-glamox-dimplex-nordic-heatpump/main/cover.png",
   "categories": ["climate"],
