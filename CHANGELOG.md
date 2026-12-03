@@ -13,5 +13,6 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Glamox integration, created from the Gladys JavaScript template.
+- Real catalog descriptions in English, French, German and Spanish.
 
 [Unreleased]: https://github.com/gboulvin/gladys-glamox-dimplex-nordic-heatpump/commits/main
